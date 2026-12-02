@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/KleeneExpressions/KleeneExpressions.csproj" />
+    <Project Path="src/Muon/Muon.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/KleeneExpressions.Tests/KleeneExpressions.Tests.csproj" />
+    <Project Path="tests/Muon.Tests/Muon.Tests.csproj" />
+  </Folder>
+</Solution>

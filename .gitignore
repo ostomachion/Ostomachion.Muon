@@ -1,0 +1,9 @@
+**/[Bb]in/
+**/[Oo]bj/
+**/[Tt]est[Rr]esults/
+/artifacts/
+
+.vs/
+.idea/
+*.user
+*.suo
